@@ -1,0 +1,101 @@
+  /* ---- Background Animation ---- */
+  body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .wrapper {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 40px 30px;
+    width: 350px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    animation: fadeInUp 1s ease;
+  }
+
+  h1 {
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  label {
+    display: block;
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 14px;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    margin-top: 6px;
+    background: rgba(255,255,255,0.85);
+    color: #333;
+    transition: all 0.3s ease;
+  }
+
+  input:focus {
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transform: scale(1.02);
+  }
+
+  #SignupBtn {
+    width: 100%;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+  }
+
+  #SignupBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.4);
+  }
+
+  a {
+    color: #ffb3d9;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      transform: translateY(40px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  /* Floating animation for wrapper */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .wrapper:hover {
+    animation: float 3s ease-in-out infinite;
+  }
